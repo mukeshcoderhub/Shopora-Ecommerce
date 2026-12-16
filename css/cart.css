@@ -1,0 +1,145 @@
+header {
+  width: 100%;
+  height: 8%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 30px;
+}
+
+header a {
+  text-decoration: none;
+  color: black;
+}
+
+main {
+  width: 100%;
+  height: 92%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cart-sec {
+  width: 30%;
+  height: 90%;
+  border: 1px solid black;
+  border-radius: 10px;
+  display: grid;
+  grid-template-rows: 1fr 10fr 2fr;
+}
+
+.cart-sec .cart-header {
+  border-radius: 10px 10px 0 0;
+  background-color: rgb(221, 221, 221);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.cart-sec .cart-items {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  gap: 10px;
+}
+
+.cart-sec .cart-bottom {
+  background-color: rgb(221, 221, 221);
+  border-radius: 0 0 10px 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cart-sec .cart-bottom .price-details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.cart-sec .cart-bottom .buyBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cart-sec .cart-bottom .buyBtn button {
+  padding: 8px;
+  width: 100%;
+  font-size: 18px;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  background-color: #f88b96;
+  cursor: pointer;
+}
+
+.cart-sec .cart-bottom .buyBtn button:hover {
+  background-color: #ff7a87;
+}
+
+.no-items {
+  text-align: center;
+}
+.cart-item {
+  width: 100%;
+  height: 60px;
+  display: grid;
+  grid-template-columns: 1fr 4fr 2fr;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+
+.cart-item .img-div {
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cart-item .img-div img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.cart-item .title-div {
+  display: flex;
+  justify-content: flex-start;
+  padding: 0px 10px;
+  align-items: center;
+  font-weight: 500;
+}
+
+.cart-item .price-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.cart-item .price-div i {
+  font-size: 20px;
+  color: red;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .cart-sec {
+    width: 90%;
+  }
+
+  .cart-item {
+    padding: 0px 5px;
+  }
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce</title>
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/login.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- navbar -->
+    <header>
+      <!-- mobile sidebar -->
+      <div class="mobile-sidebar remove">
+        <i id="MobileNavbarToggle" class="fa-solid fa-xmark closeMobileNavbar"></i>
+        <div class="header-navbar-mobile">
+          <nav>
+            <a href="#">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="#" id="loginOpenBtn" class="">Login</a>
+            <a href="#" id="logoutBtn" class="remove">Logout</a>
+          </nav>
+        </div>
+        <div class="header-icons-mobile">
+          <i id="goToCart" class="fa-brands fa-opencart"></i>
+          <i class="fa-regular fa-heart"></i>
+          <div class="user-info remove">
+            <p>Hi, <span id="user-info-name">Mukesh</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- pc header -->
+      <div class="header-logo">
+        <span><i class="fa-solid fa-gifts"></i></span><span>Shopora.</span>
+      </div>
+      <div class="header-navbar">
+        <nav>
+          <a href="#">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="#" id="loginOpenBtn" class="">Login</a>
+          <a href="#" id="logoutBtn" class="remove">Logout</a>
+        </nav>
+      </div>
+      <div class="header-icons">
+        <i id="goToCart" class="fa-brands fa-opencart"></i>
+        <i class="fa-regular fa-heart"></i>
+        <div class="user-info remove">
+          <p>Hi, <span id="user-info-name">Mukesh</span></p>
+        </div>
+      </div>
+
+      <div id="MobileNavbarToggle" class="mobile-menu">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </div>
+    </header>
+
+    <!-- main body part -->
+    <main>
+      <h1>Gift Store</h1>
+      <a href="shop.html">Buy</a>
+      <img src="assets/home.png" alt="" />
+    </main>
+
+    <!-- login -->
+    <div id="loginContainer" class="login-container remove">
+      <i id="closeLoginBtn" class="fa-solid fa-rectangle-xmark"></i>
+      <p>Login</p>
+      <form action="submit" autocomplete="off">
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder="Enter your name"
+        />
+        <input
+          type="text"
+          name="phone"
+          id="phone"
+          placeholder="+91 00000-00000"
+        />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="js/login.js"></script>
+  </body>
+</html>
